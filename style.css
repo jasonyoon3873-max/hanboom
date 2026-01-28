@@ -858,4 +858,115 @@ body::before {
     0 0 22px rgba(255,215,0,0.9),
     inset 0 0 10px rgba(255,255,255,0.5);
 }
+/* ================================
+   TACTICAL BOARD PRO
+================================ */
+
+.tactical {
+  padding: 100px 6%;
+  background: radial-gradient(circle at top, #050a18, #02040a);
+  text-align: center;
+}
+
+.tactical h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg,#00ffd5,#5f9cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.court-pro {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 2 / 3;
+  margin: 0 auto;
+  border-radius: 24px;
+  background:
+    linear-gradient(#0c6b3d 2px, transparent 2px),
+    linear-gradient(90deg, #0c6b3d 2px, transparent 2px),
+    #0b4f2c;
+  background-size: 40px 40px;
+  box-shadow:
+    0 0 40px rgba(0,255,200,0.25),
+    inset 0 0 30px rgba(0,0,0,0.6);
+  overflow: hidden;
+}
+
+/* Court lines */
+.half-line {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  height: 2px;
+  background: rgba(255,255,255,0.5);
+}
+
+.center-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90px;
+  height: 90px;
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Canvas */
+#tacticCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  touch-action: none;
+}
+
+/* Players */
+.tactic-player {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle at top,#ffffff,#00ffd5);
+  color: #001;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 0 14px rgba(0,255,200,0.8);
+  cursor: grab;
+  z-index: 10;
+}
+
+/* Sample positions */
+.p1 { top: 80%; left: 45%; }
+.p2 { top: 60%; left: 25%; }
+.p3 { top: 60%; left: 65%; }
+.p4 { top: 35%; left: 35%; }
+.p5 { top: 20%; left: 50%; }
+
+/* Tools */
+.tactic-tools {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.tactic-tools button {
+  background: rgba(0,255,200,0.15);
+  border: 1px solid rgba(0,255,200,0.5);
+  border-radius: 14px;
+  padding: 8px 14px;
+  color: #7fffd4;
+  font-weight: 800;
+  font-size: 12px;
+  box-shadow: 0 0 14px rgba(0,255,200,0.4);
+  cursor: pointer;
+}
 
