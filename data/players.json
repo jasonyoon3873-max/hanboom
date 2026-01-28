@@ -1,0 +1,42 @@
+[
+  {
+    "name": "이태희",
+    "position": "Forward",
+    "rating": 92,
+    "tier": "elite",
+    "speed": 88,
+    "shooting": 82,
+    "passing": 75,
+    "image": "images/player1.png"
+  },
+  {
+    "name": "김민",
+    "position": "Midfielder",
+    "rating": 89,
+    "tier": "gold",
+    "speed": 85,
+    "shooting": 80,
+    "passing": 88,
+    "image": "images/player2.png"
+  },
+  {
+    "name": "이현호",
+    "position": "Defender",
+    "rating": 90,
+    "tier": "elite",
+    "speed": 82,
+    "shooting": 70,
+    "passing": 85,
+    "image": "images/player3.png"
+  },
+  {
+    "name": "윤재현",
+    "position": "Goalkeeper",
+    "rating": 87,
+    "tier": "neon",
+    "speed": 75,
+    "shooting": 65,
+    "passing": 80,
+    "image": "images/player4.png"
+  }
+]

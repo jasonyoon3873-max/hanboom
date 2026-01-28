@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hanboom Squad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>한봄풋살클럽</h1>
+    <p>퇴근후 가볍고 즐겁게 운동하는 축구클럽입니다 .</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>회원 데이터 수집중</h2>
+  <p>
+    Hanboom Squad is a premium competitive team platform showcasing
+    top-tier players with professional visuals, performance stats,
+    and position-based strengths.
+  </p>
+</section>
+
+<!-- PLAYERS -->
+<section class="players">
+  <h2>PLAYER LINEUP</h2>
+
+  <div class="player-scroll">
+    <div class="player-grid">
+
+      <!-- GOLD -->
+      <div class="player-card gold">
+        <div class="rating-badge">80</div>
+        <img src="images/player1.png" alt="Player">
+        <div class="player-info">
+          <div class="stats">
+            <div class="stat">
+              <span>Speed</span>
+              <div class="bar"><div class="fill" style="--value:88%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Shooting</span>
+              <div class="bar"><div class="fill" style="--value:82%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Passing</span>
+              <div class="bar"><div class="fill" style="--value:75%"></div></div>
+            </div>
+          </div>
+          <h3>권유성</h3>
+          <span>Forward</span>
+        </div>
+      </div>
+
+      <!-- NEON -->
+      <div class="player-card neon">
+        <div class="rating-badge">95</div>
+        <img src="images/player2.png" alt="Player">
+        <div class="player-info">
+          <div class="stats">
+            <div class="stat">
+              <span>Speed</span>
+              <div class="bar"><div class="fill" style="--value:90%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Shooting</span>
+              <div class="bar"><div class="fill" style="--value:85%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Passing</span>
+              <div class="bar"><div class="fill" style="--value:80%"></div></div>
+            </div>
+          </div>
+          <h3>이태희</h3>
+          <span>Midfielder</span>
+        </div>
+      </div>
+
+      <!-- ELITE -->
+      <div class="player-card elite">
+        <div class="rating-badge">89</div>
+        <img src="images/player3.png" alt="Player">
+        <div class="player-info">
+          <div class="stats">
+            <div class="stat">
+              <span>Speed</span>
+              <div class="bar"><div class="fill" style="--value:92%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Shooting</span>
+              <div class="bar"><div class="fill" style="--value:88%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Passing</span>
+              <div class="bar"><div class="fill" style="--value:83%"></div></div>
+            </div>
+          </div>
+          <h3>김민</h3>
+          <span>Defender</span>
+        </div>
+      </div>
+
+      <!-- ELITE -->
+      <div class="player-card elite">
+        <div class="rating-badge">100</div>
+        <img src="images/player4.png" alt="Player">
+        <div class="player-info">
+          <div class="stats">
+            <div class="stat">
+              <span>Speed</span>
+              <div class="bar"><div class="fill" style="--value:85%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Shooting</span>
+              <div class="bar"><div class="fill" style="--value:78%"></div></div>
+            </div>
+            <div class="stat">
+              <span>Passing</span>
+              <div class="bar"><div class="fill" style="--value:88%"></div></div>
+            </div>
+          </div>
+          <h3>윤재현</h3>
+          <span>Goalkeeper</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="tactical-board">
+  <div class="court">
+    <div class="player p1"></div>
+    <div class="player p2"></div>
+    <div class="player p3"></div>
+    <div class="player p4"></div>
+    <div class="player p5"></div>
+  </div>
+</section>
+
+<script src="js/tactical.js" defer></script>
+<section class="tactical-pro">
+  <div class="board-header">
+    <h2>HANBOOM TACTICAL BOARD</h2>
+    <div class="board-controls">
+      <button onclick="resetFormation()">Reset</button>
+      <button onclick="saveFormation()">Save</button>
+      <button onclick="loadFormation()">Load</button>
+    </div>
+  </div>
+
+  <div class="pro-board">
+    <div class="court-pro">
+
+      <!-- Half line -->
+      <div class="half-line"></div>
+      <div class="center-circle"></div>
+
+      <!-- Players -->
+      <div class="pro-player" data-id="gk" style="top:85%; left:50%;">GK</div>
+      <div class="pro-player" data-id="fixo" style="top:65%; left:50%;">DF</div>
+
+      <div class="pro-player" data-id="alaL" style="top:45%; left:25%;">ALA</div>
+      <div class="pro-player" data-id="alaR" style="top:45%; left:75%;">ALA</div>
+
+      <div class="pro-player pivot" data-id="pivot" style="top:20%; left:50%;">FW</div>
+
+    </div>
+  </div>
+</section>
+<!-- FUTSAL TACTICAL BOARD -->
+<section class="tactical-board-section">
+  <h2>TACTICAL BOARD</h2>
+
+  <div class="futsal-board">
+    <!-- Court -->
+    <div class="court">
+
+      <!-- Players -->
+      <div class="player-token" style="top:15%; left:45%;">GK</div>
+
+      <div class="player-token" style="top:40%; left:20%;">L</div>
+      <div class="player-token" style="top:40%; left:70%;">R</div>
+
+      <div class="player-token" style="top:65%; left:35%;">P</div>
+      <div class="player-token" style="top:65%; left:55%;">F</div>
+
+    </div>
+  </div>
+</section>
+<!-- FUTSAL LINEUP -->
+<section class="futsal-board">
+  <h2>포지션 보드</h2>
+  <p class="lineup-sub"> Fomation 배치 및 전략판 구상</p>
+
+  <div class="court">
+
+    <!-- GK -->
+    <div class="player-slot gk">
+      <strong>윤재현</strong>
+      <span>GK</span>
+    </div>
+
+    <!-- FIXO -->
+    <div class="player-slot fixo">
+      <strong>이태희</strong>
+      <span>풀백수비</span>
+    </div>
+
+    <!-- ALA LEFT -->
+    <div class="player-slot ala-left">
+      <strong>김민</strong>
+      <span>왼쪽 윙</span>
+    </div>
+
+    <!-- ALA RIGHT -->
+    <div class="player-slot ala-right">
+      <strong>이현호</strong>
+      <span>오른쪽 윙</span>
+    </div>
+
+    <!-- PIVOT -->
+    <div class="player-slot pivot">
+      <strong>김동우</strong>
+      <span>공격형 미드필더</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>READY TO BUILD YOUR LEGACY?</h2>
+  <p>매주 목요일 저녁 8시~10시 남사배수지에서</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Hanboom Squad. All Rights Reserved.</p>
+</footer>
+<!-- PLAYER MODAL -->
+<div class="player-modal" id="playerModal">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeModal()">×</span>
+    <h2 id="modalName">PLAYER NAME</h2>
+    <p id="modalPos">POSITION</p>
+    <div id="modalStats"></div>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.player-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const name = card.querySelector('h3')?.innerText || '';
+    const pos = card.querySelector('span')?.innerText || '';
+    const stats = card.querySelector('.stats')?.innerHTML || '';
+
+    document.getElementById('modalName').innerText = name;
+    document.getElementById('modalPos').innerText = pos;
+    document.getElementById('modalStats').innerHTML = stats;
+
+    document.getElementById('playerModal').classList.add('active');
+  });
+});
+
+function closeModal() {
+  document.getElementById('playerModal').classList.remove('active');
+}
+</script>
+<script>
+document.querySelectorAll('.player-token').forEach(token => {
+  let isDragging = false;
+  let offsetX = 0;
+  let offsetY = 0;
+
+  const startDrag = (e) => {
+    isDragging = true;
+    const rect = token.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    offsetX = clientX - rect.left;
+    offsetY = clientY - rect.top;
+  };
+
+  const onDrag = (e) => {
+    if (!isDragging) return;
+    const court = token.parentElement.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+
+    let x = clientX - court.left - offsetX;
+    let y = clientY - court.top - offsetY;
+
+    token.style.left = `${x}px`;
+    token.style.top = `${y}px`;
+  };
+
+  const endDrag = () => isDragging = false;
+
+  token.addEventListener('mousedown', startDrag);
+  token.addEventListener('mousemove', onDrag);
+  token.addEventListener('mouseup', endDrag);
+  token.addEventListener('mouseleave', endDrag);
+
+  token.addEventListener('touchstart', startDrag);
+  token.addEventListener('touchmove', onDrag);
+  token.addEventListener('touchend', endDrag);
+});
+</script>
+<script>
+const players = document.querySelectorAll('.pro-player');
+let active = null;
+let offsetX = 0;
+let offsetY = 0;
+
+players.forEach(p => {
+  p.addEventListener('mousedown', startDrag);
+  p.addEventListener('touchstart', startDrag);
+
+  p.addEventListener('mousemove', drag);
+  p.addEventListener('touchmove', drag);
+
+  p.addEventListener('mouseup', endDrag);
+  p.addEventListener('mouseleave', endDrag);
+  p.addEventListener('touchend', endDrag);
+});
+
+function startDrag(e) {
+  active = e.currentTarget;
+  const rect = active.getBoundingClientRect();
+  const cx = e.touches ? e.touches[0].clientX : e.clientX;
+  const cy = e.touches ? e.touches[0].clientY : e.clientY;
+  offsetX = cx - rect.left;
+  offsetY = cy - rect.top;
+}
+
+function drag(e) {
+  if (!active) return;
+  const court = document.querySelector('.court-pro').getBoundingClientRect();
+  const cx = e.touches ? e.touches[0].clientX : e.clientX;
+  const cy = e.touches ? e.touches[0].clientY : e.clientY;
+
+  let x = cx - court.left - offsetX + active.offsetWidth/2;
+  let y = cy - court.top - offsetY + active.offsetHeight/2;
+
+  active.style.left = `${x}px`;
+  active.style.top  = `${y}px`;
+}
+
+function endDrag() {
+  active = null;
+}
+
+/* SAVE / LOAD (LocalStorage) */
+function saveFormation() {
+  const data = [];
+  document.querySelectorAll('.pro-player').forEach(p => {
+    data.push({
+      id: p.dataset.id,
+      left: p.style.left,
+      top: p.style.top
+    });
+  });
+  localStorage.setItem('hanboom-formation', JSON.stringify(data));
+  alert('Formation Saved!');
+}
+
+function loadFormation() {
+  const data = JSON.parse(localStorage.getItem('hanboom-formation'));
+  if (!data) return alert('No saved formation');
+  data.forEach(d => {
+    const p = document.querySelector(`.pro-player[data-id="${d.id}"]`);
+    if (p) {
+      p.style.left = d.left;
+      p.style.top  = d.top;
+    }
+  });
+}
+
+function resetFormation() {
+  location.reload();
+}
+</script>
+
+</body>
+</html>
